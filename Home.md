@@ -1,9 +1,8 @@
-# CSS com SASS
+# Le Scone
 
 > Projeto desenvolvido para explorar os conceitos abordados no SASS.
 
 ![Logo do SASS](https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/header.png)
-
 
 [https://sass-lang.com/][sass]
 
