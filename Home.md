@@ -486,29 +486,6 @@ make install
 npm test
 ``` -->
 
-<!-- ## Histórico de lançamentos
-
-- 0.2.1
-  - MUDANÇA: Atualização de docs (código do módulo permanece inalterado)
-- 0.2.0
-  - MUDANÇA: Remove `setDefaultXYZ()`
-  - ADD: Adiciona `init()`
-- 0.1.1
-  - CONSERTADO: Crash quando chama `baz()` (Obrigado @NomeDoContribuidorGeneroso!)
-- 0.1.0
-  - O primeiro lançamento adequado
-  - MUDANÇA: Renomeia `foo()` para `bar()`
-- 0.0.1
-  - Trabalho em andamento -->
-
-## Meta
-
-Werlesson Vieira – [@werlessonvieira](https://twitter.com/werlessonvieira) – werlessono@gmail.com
-
-Distribuído sob a licença [MIT][mit]. Veja `LICENSE` para mais informações.
-
-[https://github.com/werlesson](https://github.com/werlesson)
-
 [npm-image]: https://img.shields.io/npm/v/datadog-metrics.svg?style=flat-square
 [npm-url]: https://npmjs.org/package/datadog-metrics
 [npm-downloads]: https://img.shields.io/npm/dm/datadog-metrics.svg?style=flat-square
