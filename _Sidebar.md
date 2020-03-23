@@ -14,3 +14,4 @@
 1. [Partials](/werlesson/css-com-sass/wiki/Partials)
 1. [Variáveis](/werlesson/css-com-sass/wiki/Variáveis)
 1. [Nesting](/werlesson/css-com-sass/wiki/Nesting)
+1. [Mixin](/werlesson/css-com-sass/wiki/Mixin)
