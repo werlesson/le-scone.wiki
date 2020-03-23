@@ -1,6 +1,3 @@
-
-# Meta
-
 Werlesson Vieira – [@werlessonvieira](https://twitter.com/werlessonvieira) – werlessono@gmail.com
 
 Distribuído sob a licença [MIT][mit]. Veja `LICENSE` para mais informações.
