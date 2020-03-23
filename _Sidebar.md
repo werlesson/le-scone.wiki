@@ -18,3 +18,4 @@
 1. [Extend](/werlesson/css-com-sass/wiki/Extend)
 1. [Operadores](/werlesson/css-com-sass/wiki/Operadores)
 1. [Condicionais](/werlesson/css-com-sass/wiki/Condicionais)
+1. [Functions](/werlesson/css-com-sass/wiki/Functions)
