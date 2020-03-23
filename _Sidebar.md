@@ -1,6 +1,12 @@
+[Início](/werlesson/css-com-sass/wiki)
+
 #### Projeto
 
-1. [Início](/werlesson/css-com-sass/wiki)
-1. [Fundamentos](/werlesson/css-com-sass/wiki/Fundamentos)
+1. Introdução
+1. Seção
+1. Mixins
 
 #### SASS
+
+1. Introdução
+1. [Fundamentos](/werlesson/css-com-sass/wiki/Fundamentos)
