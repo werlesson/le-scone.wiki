@@ -8,5 +8,5 @@
 
 #### SASS
 
-1. [Introdução SASS](werlesson/css-com-sass/wiki/Introdução-SASS)
+1. [Introdução SASS](/werlesson/css-com-sass/wiki/Introdução-SASS)
 1. [Fundamentos](/werlesson/css-com-sass/wiki/Fundamentos)
