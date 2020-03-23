@@ -12,3 +12,4 @@
 1. [Fundamentos](/werlesson/css-com-sass/wiki/Fundamentos)
 1. [Import](/werlesson/css-com-sass/wiki/Import)
 1. [Partials](/werlesson/css-com-sass/wiki/Partials)
+1. [Variáveis](/werlesson/css-com-sass/wiki/Variáveis)
