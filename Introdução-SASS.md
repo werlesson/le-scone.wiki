@@ -1,6 +1,6 @@
 # Introdução ao SASS
 
-![Logo do SASS](https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/header.png)
+![Logo do SASS][sass-image]
 
 [**SASS**][sass] _(em inglês, "syntactically awesome stylesheets", ou "folhas de estilo sintaticamente incríveis")_ é um pré-processador de CSS que adiciona capacidade de uma linguagem de programação no CSS. Esta ferramenta facilita bastante o desenvolvimento da folha de estilo de um projeto, pois com a capacidade de programação, permite agilizar esse processo, diminuindo linhas de código, diminuindo o tamanho do arquivo e uma maior agilidade, economizando tempo.
 
@@ -52,5 +52,5 @@ Há ainda a possibilidade de converter os arquivos já minificados, basta acresc
 sass --watch PATH_PASTA_ORIGEM:PATH_PASTA_DESTINO --style compressed
 ```
 
-
 [sass]: https://sass-lang.com/
+[sass-image]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/header.png
