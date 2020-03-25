@@ -2,8 +2,8 @@
 
 #### Projeto
 
-1. [Introdução ao Projeto](/werlesson/le-scone/wiki/Introdução-Projeto)
-1. [Mixins e variáveis do projeto](/werlesson/le-scone/wiki/Mixins-e-Vari%C3%A1veis-do-Projeto)
+1. [Introdução](/werlesson/le-scone/wiki/Introdução-Projeto)
+1. [Mixins e variáveis](/werlesson/le-scone/wiki/Mixins-e-Vari%C3%A1veis-do-Projeto)
 
 #### SASS
 
