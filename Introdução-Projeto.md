@@ -34,13 +34,12 @@ E para o esquema de fontes, foram adotadas a _PT Mono_ e a _Aref Ruqaa_, dispost
 ![Fonte Aref Ruqaa][font-image-01]
 ![Fonte PT Mono][font-image-02]
 
-[colors]: https://color.adobe.com/pt/Le-Scone-color-theme-14589158
-[colors-image]: https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/wiki/colors.png
-[adobe-color]: https://color.adobe.com/pt/explore
 [fonts]: https://fonts.google.com/
-[font-image-01]: https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/wiki/font-01.png
-[font-image-02]: https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/wiki/font-02.png
-[section-01]: https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/wiki/site-01.png
-[section-02]: https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/wiki/site-02.png
-[section-03]: https://raw.githubusercontent.com/werlesson/css-com-sass/master/img/wiki/site-03.png
-
+[colors]: https://color.adobe.com/pt/Le-Scone-color-theme-14589158
+[adobe-color]: https://color.adobe.com/pt/explore
+[section-01]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/site-01.png
+[section-02]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/site-02.png
+[section-03]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/site-03.png
+[colors-image]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/colors.png
+[font-image-01]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/font-01.png
+[font-image-02]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/font-02.png
