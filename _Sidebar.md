@@ -3,7 +3,6 @@
 #### Projeto
 
 1. [Introdução ao Projeto](/werlesson/css-com-sass/wiki/Introdução-Projeto)
-1. Seção
 1. Mixins
 
 #### SASS
