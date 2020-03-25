@@ -4,4 +4,4 @@
 
 ![Imagem do Projeto][image-project]
 
-[image-project]: https://github.com/werlesson/css-com-sass/blob/master/img/LeScone.jpg?raw=true
+[image-project]: https://github.com/werlesson/le-scone/blob/master/img/LeScone.jpg?raw=true
