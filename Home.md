@@ -4,4 +4,4 @@
 
 ![Imagem do Projeto][image-project]
 
-[image-project]: https://github.com/werlesson/le-scone/blob/master/img/LeScone.jpg?raw=true
+[image-project]: https://raw.githubusercontent.com/werlesson/le-scone/master/img/wiki/site-01.png
