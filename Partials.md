@@ -4,8 +4,12 @@ Você pode criar arquivos Sass parciais que contêm pequenos trechos de CSS que 
 
 ## Exemplo
 
-![Exemplo de partials](https://github.com/werlesson/css-com-sass/blob/master/img/wiki/partials-01.png?raw=true)
+![Exemplo de partials][example-partials]
 
-![Exemplo de @import](https://github.com/werlesson/css-com-sass/blob/master/img/wiki/partials-02.png?raw=true)
+![Exemplo de @import][example-import]
 
-Exemplos retirados [aqui](https://www.w3schools.com/sass/sass_import.asp).
+Exemplos retirados [aqui][w3c-import].
+
+[w3c-import]: https://www.w3schools.com/sass/sass_import.asp
+[example-import]: https://github.com/werlesson/le-scone/blob/master/img/wiki/partials-02.png?raw=true
+[example-partials]: https://github.com/werlesson/le-scone/blob/master/img/wiki/partials-01.png?raw=true
